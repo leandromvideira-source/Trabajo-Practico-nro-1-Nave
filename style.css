@@ -18,12 +18,9 @@
     /* color fondo header */
 }
 
-
 main {
     background-color: #FCFBFF;
 }
-
-
 
 
 /*-------------------------------------- HEADER ------------------------------------*/
@@ -64,7 +61,7 @@ header {
     display: none;
 }
 
-/* -----------------------------nav-links del centro del header----------------------- */
+/* ---nav-links del dentro del header-- */
 a {
     text-decoration: none;
     color: inherit;
@@ -75,9 +72,7 @@ a {
     align-items: center;
     gap: 20px;
     margin-left: auto;
-    /* Empuja el menu a la izquierda de los botones */
     margin-right: 50px;
-    /* Espacio antes de los botones */
     font-size: 1em;
     font-weight: bold;
 }
@@ -112,7 +107,7 @@ a {
 }
 
 
-/* ---------------------------------NAV BUTTON RIGHT---------------------------------- */
+/* ---NAV BUTTON RIGHT-- */
 
 .nav-buttons {
     display: flex;
@@ -175,7 +170,11 @@ a {
     display: flex;
     justify-content: space-between;
 }
+/* MOBILE */
 
+.header__mobile {
+    display: none;
+}
 
 
 /* ------------------------------fin del header----------------------------------- */
@@ -183,7 +182,8 @@ a {
 
 
 
-/* --------------------------------MAIN-------------------------------------- */
+/* --------------------------------------MAIN-------------------------------------- */
+/* -------------------------------------------------------------------------------- */
 /* section 1 */
 
 /* Título Principal */
@@ -195,7 +195,6 @@ section {
 
 .section-1-container {
     max-width: 1000px;
-    /* Ancho máximo del contenedor principal */
     width: 100%;
     text-align: center;
     padding: 20px;
@@ -221,9 +220,7 @@ section {
     padding: 30px 20px;
     border-radius: 10px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
-    /* Sombra sutil */
     flex: 1;
-    /* Para que ocupen el mismo espacio */
     max-width: 300px;
     text-align: left;
 }
@@ -246,7 +243,6 @@ section {
     line-height: 1.4;
 }
 
-/* contenedor de icono */
 .icon-content {
     width: 40px;
     height: 40px;
@@ -264,7 +260,7 @@ section {
 }
 
 
-/* Sección de Historias (la banda inferior) */
+/* Sección de Historias */
 .stories-section {
     background-color: #4a148c;
     color: white;
@@ -295,15 +291,12 @@ section {
 .cta-button {
     background-color: white;
     color: var(--color-primerio-100);
-    /* Color de texto del botón, el púrpura oscuro */
     text-decoration: none;
     padding: 12px 25px;
     border-radius: 30px;
-    /* Botón ovalado */
     font-weight: bold;
     transition: background-color 0.3s;
     white-space: nowrap;
-    /* Evita que el texto del botón se rompa */
 }
 
 .cta-button:hover {
@@ -312,14 +305,8 @@ section {
     transition: all 1s;
 }
 
-.header__mobile {
-    display: none;
-}
 
 /* --------------------------SECTION 2-------------------------*/
-
-
-
 .main-title2 {
     font-size: 40px;
     color: #333;
@@ -391,14 +378,11 @@ section {
 .cta-button1 {
     background-color: var(--color-primerio-100);
     color: var(--color-primerio-0);
-    /* Color de texto del botón, el púrpura oscuro */
     text-decoration: none;
     padding: 12px 25px;
     border-radius: 30px;
-    /* Botón ovalado */
     font-weight: bold;
     white-space: nowrap;
-    /* Evita que el texto del botón se rompa */
     transition: 0.3s;
 }
 
@@ -411,6 +395,7 @@ section {
     transition: all 0.5s;
 }
 
+/* MOBILE */
 .bannercard_mobile {
     display: none;
 }
@@ -423,8 +408,10 @@ section {
     display: none;
 }
 
+/* --------------------------------FIN DEL MAIN------------------------------------ */
+/* -------------------------------------------------------------------------------- */
 
-/* -----------------footer--------------------- */
+/* -----------------------------------Footer--------------------------------------- */
 
 .footer {
     background-color: #ffffff;
@@ -481,10 +468,8 @@ section {
     margin-top: 45px;
 }
 
-/* ----------------------------------------------------------------------------- */
-
-
-/* ---------------- MEDIA QUERIES (DESKTOP) ---------------- */
+/* --------------------------------------------------------------------------------- */
+/* ---------------------------- MEDIA QUERIES (DESKTOP) ---------------------------- */
 @media (max-width: 1000px) {
 
     /* Header Desktop */
@@ -569,7 +554,6 @@ section {
         display: none;
     }
 
-
     .section2_cardcontent_mobile {
         display: flex;
         flex-direction: column;
@@ -586,7 +570,6 @@ section {
         padding: 30px;
         text-align: center;
     }
-
 
 
     .stories-section {
