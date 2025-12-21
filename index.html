@@ -6,71 +6,243 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cobrá y recibí todos los pagos al instante | Nave</title>
     <link rel="stylesheet" href="./style.css">
+    <link rel="icon" href="./images/logo-icono-removebg-preview.png">
 </head>
 
 
 <body>
     <header class="header">
-        <nav>
+        <div class="header__mobile">
+            <div class="header__layout">
+                <div class="icon__mobile-container">
+                    <button class="icon-mobile-btn">☰</button>
+                </div>
+                <div class="logo__mobile-container">
+                    <img src="./images/Galicia-Mobile.jpeg" alt="" class="logo__mobile">
+
+                </div>
+            </div>
+        </div>
+
+        <nav class="nav-container">
             <div class="content_container">
                 <div class="header_logo_content">
                     <img src="./images/Logo Nave.jpg" alt="logo_nave">
                 </div>
+                <div class="container-list">
+                    <nav class="nav-links">
+                        <a href="#" class="nav-item">Medios de cobro</a>
+                        <a href="#" class="nav-item">Más soluciones</a>
+                        <a href="#" class="nav-item">Beneficios</a>
+                        <div class="divisor"></div>
+                    </nav>
 
-                <nav>
-                    <ul class="header__nav_list">
-                        <li class="pill_item">Medios de cobro</li>
-                        <li class="pill_item">Más soluciones</li>
-                        <li class="pill_item">Beneficios</li>
-                    </ul>
-                </nav>
-                
-                <div class="divisor"></div>
-                
-                <div class="actions_container">
-
-                    <div class="actions_blog">
-                        <a href="https://navenegocios.ar/blog">Espacio Nave </a>
-                    </div>
-                    <div class="actions_login">
-                        <a href="https://www.navenegocios.com/login">Entrar a Nave</a>
+                    <div class="actions_buttons">
+                        <div class="nav-buttons">
+                            <a href="#" class="btn btn-outline">Espacio Nave</a>
+                            <a href="#" class="btn btn-filled">Entrar a Nave</a>
+                        </div>
                     </div>
                 </div>
             </div>
         </nav>
     </header>
+
+
     <main>
-        <section>
-            <h1>Te damos la bienvenida al vuelo de tu negocio</h1>
-            <div class="card_content">
-                <div class="cards-block">
-                    <div class="card">
-                        <div class="icon-container">
-                            <i class="bi bi-cash"></i>
-                        </div><br>
-                        <h3>Elegí cuándo acreditar tus ventas</h3>
-                        <p>Lo hacés desde la plataforma Nave en pocos clicks.</p>
+        <section class="Section1">
+            <div class="section-1-container">
+                <h1 class="main-title1">Te damos la bienvenida al vuelo de tu negocio</h1>
+
+                <div class="features-section">
+                    <div class="feature-card">
+                        <div class="icon-content icon-1"><img src="./images/handcash.png" alt="handcash"></div>
+                        <h3 class="feature-title">Elegí cuándo acreditar tus ventas</h3>
+                        <p class="feature-description">Lo hacés desde la plataforma Nave en pocos clicks.</p>
                     </div>
 
-                    <div class="card">
-                        <div class="icon-container">
-
-                        </div><br>
-                        <h3>Ganás más con costos bajos</h3>
-                        <p>Los costos por cobro son bajos para que tu negocio crezca.</p>
+                    <div class="feature-card">
+                        <div class="icon-content icon-2"><img src="./images/Grafico.png" alt=""></div>
+                        <h3 class="feature-title">Ganás más con costos bajos</h3>
+                        <p class="feature-description">Los costos por cobro son bajos para que tu negocio crezca.</p>
                     </div>
 
-                    <div class="card">
-                        <div class="icon-container">
-                            <img src="./images/rueda.png" alt="">
-                        </div><br>
-                        <h3>Vendés más con promos a tu medida</h3>
-                        <p>Ofrecé nuestras promos cuando pagan en tu negocio.</p>
+                    <div class="feature-card">
+                        <div class="icon-content icon-3"><img src="./images/cash.png" alt=""></div>
+                        <h3 class="feature-title">Vendés más con promos a tu medida</h3>
+                        <p class="feature-description">Ofrecé nuestras promos cuando pagan en tu negocio.</p>
+                    </div>
+
+                </div>
+
+                <div class="stories-section">
+                    <div class="stories-content">
+                        <h2 class="stories-title">Historias que vuelan</h2>
+                        <p class="stories-text">Conocé a los comercios que eligen Nave todos los días💜</p>
+                    </div>
+                    <a href="https://navenegocios.ar/blog/nosotros" class="cta-button">Conocer más</a>
+                </div>
+
+                <div class="stories-section-mobile">
+                    <div class="stories-content">
+                        <h2 class="stories-title">Historias que vuelan</h2>
+                        <p class="stories-text">Conocé a los comercios que eligen Nave todos los días💜</p>
+                    </div>
+                    <a href="https://navenegocios.ar/blog/nosotros" class="cta-button">Conocer más</a>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="section2">
+            <div>
+                <h1 class="main-title2">Encontrá el medio de cobro ideal</h1>
+                <p class="subtitle">Elegí las opciones que mejor se ajustan a tu negocio.</p>
+
+                <div class="section2_cardcontent">
+                    <div class="bannercard">
+                        <div class="qr-container">
+                            <h2 class="banner-title">QR</h2>
+                            <p class="banner-text">Ideal para cobrar en tu local o desde donde prefieras sin manejar
+                                efectivo</p>
+                            <a href="#" class="cta-button1">Conocer más</a>
+                        </div>
+                        <img src="./images/img_qr.png" alt="img_qr">
+                    </div>
+
+                    <div class="bannercard">
+                        <img src="./images/img_terminal.png" alt="img_terminal">
+                        <div class="point-container">
+                            <h2 class="banner-title">Terminal nave point</h2>
+                            <p class="banner-text">Aceptá pagos con tarjeta de débito y crédito en tu local de forma
+                                rápida y segura.</p>
+                            <a href="#" class="cta-button1">Conocer más</a>
+                        </div>
+                    </div>
+
+                    <div class="bannercard">
+                        <div class="link-container">
+                            <h2 class="banner-title">Link de pago</h2>
+                            <p class="banner-text">La forma más fácil de vender por chat y redes sociales. Compartí el
+                                link y cobrá desde cualquier lugar.</p>
+                            <a href="#" class="cta-button1">Conocer más</a>
+                        </div>
+                        <img src="./images/img_link.png" alt="img_link">
+                    </div>
+
+                    <div class="bannercard">
+                        <img src="./images/img_tiendaonline.png" alt="img_tiendaonline">
+                        <div class="tienda-container">
+                            <h2 class="banner-title">Tienda online</h2>
+                            <p class="banner-text">Ideal para cobrar en tu local o desde donde prefieras sin manejar
+                                efectivo</p>
+                            <a href="#" class="cta-button1">Conocer más</a>
+                        </div>
                     </div>
                 </div>
+
+                <div class="section2_cardcontent_mobile">
+                    <div class="bannercard_mobile">
+                        <img src="./images/img_qr.png" alt="img_qr">
+                        <div class="qr-container ">
+                            <h2 class="banner-title">QR</h2>
+                            <p class="banner-text">Ideal para cobrar en tu local o desde donde prefieras sin manejar
+                                efectivo</p>
+                            <a href="#" class="cta-button1">Conocer más</a>
+                        </div>
+                    </div>
+
+                    <div class="bannercard_mobile">
+                        <img src="./images/img_terminal.png" alt="img_terminal">
+                        <div class="point-container">
+                            <h2 class="banner-title">Terminal nave point</h2>
+                            <p class="banner-text">Aceptá pagos con tarjeta de débito y crédito en tu local de forma
+                                rápida y segura.</p>
+                            <a href="#" class="cta-button1">Conocer más</a>
+                        </div>
+                    </div>
+
+                    <div class="bannercard_mobile">
+                        <img src="./images/img_link.png" alt="img_link">
+                        <div class="link-container">
+                            <h2 class="banner-title">Link de pago</h2>
+                            <p class="banner-text">La forma más fácil de vender por chat y redes sociales. Compartí el
+                                link y cobrá desde cualquier lugar.</p>
+                            <a href="#" class="cta-button1">Conocer más</a>
+                        </div>
+                    </div>
+
+                    <div class="bannercard_mobile">
+                        <img src="./images/img_tiendaonline.png" alt="img_tiendaonline">
+                        <div class="tienda-container">
+                            <h2 class="banner-title">Tienda online</h2>
+                            <p class="banner-text">Ideal para cobrar en tu local o desde donde prefieras sin manejar
+                                efectivo</p>
+                            <a href="#" class="cta-button1">Conocer más</a>
+                        </div>
+                    </div>
+                </div>
+
+
+
             </div>
         </section>
     </main>
+
+
+    <Footer>
+        <div class="footer">
+            <div class="footer_container">
+
+                <div class="footer-section">
+                    <img src="./images/logo-icono-removebg-preview.png" alt="" class="footer-logo">
+                    <h3>NAVE</h3>
+                    <ul class="footerlist">
+                        <li><a href="https://navenegocios.ar/home">Cobrá con Nave</a></li>
+                        <li><a href="https://www.navenegocios.com/login">Entrar a Nave</a></li>
+                        <li><a href="https://navenegocios.ar/blog">El blog de Nave</a></li>
+                        <li><a href="https://navenegocios.ar/home/como-entro-a-nave">Empezar a cobrar</a></li>
+                        <li><a
+                                href="https://hacetecliente.galicia.ar/solucionesdecobro/latest/index.html?utm_content=comercios&utm_source=bancogalicia.com&utm_medium=NAVE&utm_campaign=botonhacetecliente">Abrir
+                                cuenta en Galicia</a></li>
+                        <li><a href="https://navenegocios.ar/home/cobranzas-integradas">Cobranzas integradas</a>
+                        </li>
+                        <li><a href="https://navenegocios.ar/home/developers">Nave Developers</a></li>
+                        <li><a href="https://navenegocios.ar/home/integraciones">Integraciones</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section listsinlogo">
+                    <h3>Medios de cobro</h3>
+                    <ul class="footerlist">
+                        <li><a href="https://navenegocios.ar/home/cobrar-con-qr">Cobrá con QR</a></li>
+                        <li><a href="https://navenegocios.ar/home/cobrar-con-tienda-online">Cobrá por tu tienda
+                                online</a></li>
+                        <li><a href="https://navenegocios.ar/home/cobrar-con-link-de-pago">Cobrá con Link de
+                                pago</a></li>
+                        <li><a href="https://navenegocios.ar/home/cobrar-con-nave-point">Cobrá con Nave Point</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-section listsinlogo">
+                    <h3>Beneficios</h3>
+                    <ul class="footerlist">
+                        <li><a href="https://navenegocios.ar/home/promociones">Promociones</a></li>
+                        <li><a href="https://navenegocios.ar/home/promociones/mapa-de-nave">Mapa de Nave</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section listsinlogo">
+                    <h3>Te puede interesar</h3>
+                    <ul class="footerlist">
+                        <li><a href="https://www.galicia.ar/personas">Galicia</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </Footer>
 </body>
 
 </html>
