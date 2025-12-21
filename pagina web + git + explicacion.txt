@@ -1,0 +1,12 @@
+https://leandromvideira-source.github.io/Trabajo-Practico-nro-1-Nave/
+https://github.com/leandromvideira-source/Trabajo-Practico-nro-1-Nave
+
+
+Lo que hice fue prediseñar en excalidraw toda la pagina aunque me fui dando cuenta sobre la marcha en que necesitaba mas divisiones. 
+
+En el VSC me di cuenta que tenia que hacer una parte mobile y otra para desktop, osea que tuve que hacer como dos header. Obviamente con la parte mobile oculta. (no encontre o al menos no me acuerdo como optimizar esa parte y reutilizar todo para que tambien sea mobile, en vez de copiar todo dos veces y ponerle una class= "XXX_mobile".
+En el VCS separe por secciones y tambien en el CSS, fui haciendolo a medida que el html se iba creando. Hice el header y luego el ccs. Despues el main con sus secciones y el ccs y final el footer y despues el ccs. nose si esta bien. Capaz es mejor primero hacer todo el html y luego el ccs.
+En el CCS, al final de cada seccion, esta la parte mobile: display flex none.
+Al final de todo el CSS esta el responsive.
+
+Me cuesta mucho ponerle nombres a las clases para que lo pueda identifcar. Es mi primera vez haciendo programacion. 
